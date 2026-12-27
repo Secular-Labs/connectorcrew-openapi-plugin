@@ -16,7 +16,7 @@ Turn an OpenAPI or Swagger spec into a short, checked list of MCP tools before y
 
 ## Data
 
-The plugin connects to one server, connectorcrew.com. It sends the spec address or spec text you give it, and the tool definitions it checks. For a large local file it runs a small Python script on your machine that removes examples and schemas, then sends the shorter outline. The server never calls your API and does not store specs you paste. See https://connectorcrew.com/privacy.
+The plugin connects to one server, connectorcrew.com. It sends the spec address or spec text you give it, and the tool definitions it checks. For a large local file, Claude first writes a shorter outline without examples and schemas, and sends that. The server never calls your API and does not store specs you paste. See https://connectorcrew.com/privacy.
 
 A pass is not an approval. Each directory makes its own decision. Not affiliated with the OpenAPI Initiative, the Linux Foundation or Anthropic.
 

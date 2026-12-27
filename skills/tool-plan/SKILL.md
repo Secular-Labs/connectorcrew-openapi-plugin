@@ -17,4 +17,4 @@ Keep reading and changing data in separate tools. If the API moves money or cryp
 
 ## Large files
 
-A local spec can be too big to send. Run `python3 ${CLAUDE_SKILL_DIR}/scripts/outline.py <file> > outline.json`, tell the user that the outline goes to connectorcrew.com, and send it as `spec_text`. If the outline is still too big, ask which part of the API matters most.
+A local spec can be too big to send. Read it and write a shorter outline yourself: keep openapi or swagger, info.title, the securitySchemes types, and for each operation its path, method, operationId, summary, tags and path and query parameters (name, in, required); drop examples, schemas and servers, and give each response the description "outline". Tell the user that the outline goes to connectorcrew.com, and send it as `spec_text`. If it is still over 200 KB, ask which part of the API matters most.
