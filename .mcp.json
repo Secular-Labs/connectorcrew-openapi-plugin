@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "connectorcrew-openapi": {
+      "type": "http",
+      "url": "https://connectorcrew.com/openapi/mcp"
+    }
+  }
+}

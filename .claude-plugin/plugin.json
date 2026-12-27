@@ -1,0 +1,15 @@
+{
+  "name": "connectorcrew-openapi",
+  "displayName": "MCP Tool Planner for OpenAPI by ConnectorCrew.com",
+  "version": "1.0.0",
+  "description": "Turn an OpenAPI or Swagger spec into a small, checked set of MCP tools and a build brief, using ConnectorCrew's free read-only checks. Not affiliated with the OpenAPI Initiative.",
+  "author": { "name": "ConnectorCrew.com by Secular Labs", "url": "https://connectorcrew.com" },
+  "homepage": "https://connectorcrew.com/openapi",
+  "repository": "https://github.com/Secular-Labs/connectorcrew-openapi-plugin",
+  "license": "MIT",
+  "keywords": ["openapi", "swagger", "mcp", "connector", "api"],
+  "documentationUrl": "https://connectorcrew.com/openapi",
+  "supportUrl": "https://connectorcrew.com/contact",
+  "privacyPolicyUrl": "https://connectorcrew.com/privacy",
+  "termsOfServiceUrl": "https://connectorcrew.com/terms"
+}
